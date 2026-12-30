@@ -5,7 +5,8 @@
 - Amaç: Liquid Glass tasarımlı, koskocaman VERRA butonuna tıklandıkça yukarıdan aşağı `verra` kelimeleri düşüren sade web sitesi.
 - Ana dosyalar: `index.html` (tek dosyalık arayüz), `baslat.py` (`/verra` uzantısını sunan yerel Python 3 HTTP sunucusu)
 - Yerel erişim: `http://localhost:8080/verra` (`/` adresi `/verra` uzantısına yönlendirilir)
-- Güncel durum: Premium Liquid Glass sürümü (mikro-ızgara zemin, 3 derinlik katmanlı `verra` yağmuru, `Tıklama`/`Ekranda` metrikleri ve `Temizle` butonu) uygulandı; HTML etiket dengesi, JS `node --check` ve canlı `/verra` 200 OK testi geçti (gerçek tarayıcıda test edilmedi).
+- GitHub repo (public): `https://github.com/kedikestel11-code/verra`
+- Güncel durum: Premium Liquid Glass sürümü doğrulandı ve public GitHub reposu (`https://github.com/kedikestel11-code/verra`) oluşturularak `main` dalına yüklendi (gerçek tarayıcıda test edilmedi).
 
 ## Kalıcı Çalışma Kuralları
 - Her kod değişikliğinden önce ilgili dosyanın güncel hâlini diskten oku.
